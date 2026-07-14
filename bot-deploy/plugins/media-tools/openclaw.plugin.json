@@ -1,0 +1,39 @@
+{
+  "id": "media-tools",
+  "name": "Media Tools",
+  "description": "YouTube and Spotify search, info, and download via yt-dlp with cookies.",
+  "version": "1.0.0",
+  "activation": { "onStartup": true },
+  "contracts": {
+    "tools": [
+      "youtube_search",
+      "youtube_info",
+      "youtube_download_audio",
+      "spotify_search",
+      "spotify_info",
+      "generate_image"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "ytdlpPath": {
+        "type": "string",
+        "description": "Path to yt-dlp executable"
+      },
+      "youtubeCookies": {
+        "type": "string",
+        "description": "Path to YouTube cookies file (Netscape format)"
+      },
+      "spotifyCookies": {
+        "type": "string",
+        "description": "Path to Spotify cookies file (Netscape format)"
+      },
+      "downloadDir": {
+        "type": "string",
+        "description": "Directory for downloaded files"
+      }
+    }
+  }
+}
